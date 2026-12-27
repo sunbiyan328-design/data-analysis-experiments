@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.pth
+*.csv
+*.txt
+data/
+student_package/
+!requirements.txt
